@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ahmedabad Population Data</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ahmedabad Population Data</h1>
+
+    <h2>Current Live Population: <div id="pop"></div></h2>
+    <h2>Yearly Data</h2>
+    <table>
+        <tr>
+            <th>Year</th>
+            <th>Population</th>
+            <th>Growth Rate</th>
+        </tr>
+        <!-- Add rows for each year -->
+        <tr><td>2024</td><td>88,54,000</td><td>2.35%</td></tr>
+        <tr><td>2023</td><td>86,51,000</td><td>2.38%</td></tr>
+        <tr><td>2022</td><td>84,50,000</td><td>2.39%</td></tr>
+        <tr><td>2021</td><td>82,53,000</td><td>2.41%</td></tr>
+        <tr><td>2020</td><td>80,59,000</td><td>2.41%</td></tr>
+        <tr><td>2019</td><td>78,69,000</td><td>2.45%</td></tr>
+        <tr><td>2018</td><td>76,81,000</td><td>2.62%</td></tr>
+        <tr><td>2017</td><td>74,85,000</td><td>2.60%</td></tr>
+        <tr><td>2016</td><td>72,95,000</td><td>2.62%</td></tr>
+        <tr><td>2015</td><td>71,09,000</td><td>2.61%</td></tr>
+        <tr><td>2014</td><td>69,28,000</td><td>2.61%</td></tr>
+        <tr><td>2013</td><td>67,52,000</td><td>2.61%</td></tr>
+        <tr><td>2012</td><td>65,80,000</td><td>2.60%</td></tr>
+        <tr><td>2011</td><td>64,13,000</td><td>2.61%</td></tr>
+        <tr><td>2010</td><td>62,50,000</td><td>2.63%</td></tr>
+    </table>
+    <h2>Predictions</h2>
+    <table>
+        <tr>
+            <th>Year</th>
+            <th>Projected Population</th>
+        </tr>
+        <!-- Add rows for each prediction -->
+        <tr><td>2025</td><td>78,69,667</td></tr>
+        <tr><td>2030</td><td>88,01,211</td></tr>
+        <tr><td>2035</td><td>98,31,132</td></tr>
+        <tr><td>2040</td><td>1,09,74,287</td></tr>
+        <tr><td>2045</td><td>1,22,48,380</td></tr>
+        <tr><td>2050</td><td>1,36,72,194</td></tr>
+    </table>
+    <script>
+function getRandomInt(min, max) {
+  min = Math.ceil(min);
+  max = Math.floor(max);
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+setInterval(function() {
+  let randomNumber = getRandomInt(7969667,8000000);
+  document.getElementById('pop').textContent = randomNumber;
+}, 5000);
+
+
+    </script>
+</body>
+</html>

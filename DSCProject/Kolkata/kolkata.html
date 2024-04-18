@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kolkata Population Data</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <h1>Kolkata Population Data</h1>
+
+    <h2>Current Live Population: <div id="pop"></div></h2>
+    <h2>Yearly Data</h2>
+    <table>
+        <tr>
+            <th>Year</th>
+            <th>Population</th>
+            <th>Growth Rate</th>
+        </tr>
+        <!-- Add rows for each year -->
+        <tr><td>2024</td><td>1,55,71,000</td><td>1.55%</td></tr>
+        <tr><td>2023</td><td>1,53,33,000</td><td>1.31%</td></tr>
+        <tr><td>2022</td><td>1,51,34,000</td><td>1.07%</td></tr>
+        <tr><td>2021</td><td>1,49,74,000</td><td>0.84%</td></tr>
+        <tr><td>2020</td><td>1,48,50,000</td><td>0.64%</td></tr>
+        <tr><td>2019</td><td>1,47,55,000</td><td>0.50%</td></tr>
+        <tr><td>2018</td><td>1,46,81,000</td><td>0.60%</td></tr>
+        <tr><td>2017</td><td>1,45,94,000</td><td>0.59%</td></tr>
+        <tr><td>2016</td><td>1,45,08,000</td><td>0.59%</td></tr>
+        <tr><td>2015</td><td>1,44,23,000</td><td>0.59%</td></tr>
+        <tr><td>2014</td><td>1,43,38,000</td><td>0.60%</td></tr>
+        <tr><td>2013</td><td>1,42,53,000</td><td>0.59%</td></tr>
+        <tr><td>2012</td><td>1,41,69,000</td><td>0.59%</td></tr>
+        <tr><td>2011</td><td>1,40,86,000</td><td>0.59%</td></tr>
+        <tr><td>2010</td><td>1,40,03,000</td><td>0.60%</td></tr>
+    </table>
+    <h2>Predictions</h2>
+    <table>
+        <tr>
+            <th>Year</th>
+            <th>Projected Population</th>
+        </tr>
+        <!-- Add rows for each prediction -->
+        <tr><td>2025</td><td>1,58,10,000</td></tr>
+        <tr><td>2030</td><td>1,69,20,000</td></tr>
+        <tr><td>2035</td><td>1,80,70,000</td></tr>
+        <tr><td>2040</td><td>1,92,60,000</td></tr>
+        <tr><td>2045</td><td>2,04,90,000</td></tr>
+        <tr><td>2050</td><td>2,17,70,000</td></tr>
+    </table>
+    <script>
+function getRandomInt(min, max) {
+  min = Math.ceil(min);
+  max = Math.floor(max);
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+setInterval(function() {
+  let randomNumber = getRandomInt(15571000, 15610000);
+  document.getElementById('pop').textContent = randomNumber;
+}, 5000);
+
+
+    </script>
+</body>
+</html>

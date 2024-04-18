@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chennai Population Data</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <h1>Chennai Population Data</h1>
+
+    <h2>Current Live Population: <div id="pop"></div></h2>
+    <h2>Yearly Data</h2>
+    <table>
+        <tr>
+            <th>Year</th>
+            <th>Population</th>
+            <th>Growth Rate</th>
+        </tr>
+        <!-- Add rows for each year -->
+        <tr><td>2024</td><td>1,20,54,000</td><td>2.36%</td></tr>
+        <tr><td>2023</td><td>1,17,76,000</td><td>2.37%</td></tr>
+        <tr><td>2022</td><td>1,15,03,000</td><td>2.39%</td></tr>
+        <tr><td>2021</td><td>1,12,35,000</td><td>2.41%</td></tr>
+        <tr><td>2020</td><td>1,09,71,000</td><td>2.43%</td></tr>
+        <tr><td>2019</td><td>1,07,11,000</td><td>2.44%</td></tr>
+        <tr><td>2018</td><td>1,04,56,000</td><td>2.62%</td></tr>
+        <tr><td>2017</td><td>1,01,89,000</td><td>2.61%</td></tr>
+        <tr><td>2016</td><td>99,30,000</td><td>2.61%</td></tr>
+        <tr><td>2015</td><td>96,77,000</td><td>2.61%</td></tr>
+        <tr><td>2014</td><td>94,31,000</td><td>2.61%</td></tr>
+        <tr><td>2013</td><td>91,91,000</td><td>2.61%</td></tr>
+        <tr><td>2012</td><td>89,57,000</td><td>2.62%</td></tr>
+        <tr><td>2011</td><td>87,28,000</td><td>2.61%</td></tr>
+        <tr><td>2010</td><td>85,06,000</td><td>2.61%</td></tr>
+    </table>
+    <h2>Predictions</h2>
+    <table>
+        <tr>
+            <th>Year</th>
+            <th>Projected Population</th>
+        </tr>
+        <!-- Add rows for each prediction -->
+        <tr><td>2025</td><td>1,23,08,000</td></tr>
+        <tr><td>2030</td><td>1,35,70,000</td></tr>
+        <tr><td>2035</td><td>1,49,30,000</td></tr>
+        <tr><td>2040</td><td>1,63,90,000</td></tr>
+        <tr><td>2045</td><td>1,79,60,000</td></tr>
+        <tr><td>2050</td><td>1,96,40,000</td></tr>
+    </table>
+    <script>
+function getRandomInt(min, max) {
+  min = Math.ceil(min);
+  max = Math.floor(max);
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+setInterval(function() {
+  let randomNumber = getRandomInt(12054000, 12108000);
+  document.getElementById('pop').textContent = randomNumber;
+}, 5000);
+
+
+    </script>
+</body>
+</html>

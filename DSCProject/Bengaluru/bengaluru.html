@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bengaluru Population Data</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bengaluru Population Data</h1>
+
+    <h2>Current Live Population: <div id="pop"></div></h2>
+    <h2>Yearly Data</h2>
+    <table>
+        <tr>
+            <th>Year</th>
+            <th>Population</th>
+            <th>Growth Rate</th>
+        </tr>
+        <!-- Add rows for each year -->
+        <tr><td>2024</td><td>1,40,08,000</td><td>2.94%</td></tr>
+        <tr><td>2023</td><td>1,36,08,000</td><td>3.15%</td></tr>
+        <tr><td>2022</td><td>1,31,93,000</td><td>3.35%</td></tr>
+        <tr><td>2021</td><td>1,27,65,000</td><td>3.55%</td></tr>
+        <tr><td>2020</td><td>1,23,27,000</td><td>3.74%</td></tr>
+        <tr><td>2019</td><td>1,18,83,000</td><td>3.87%</td></tr>
+        <tr><td>2018</td><td>1,14,40,000</td><td>4.09%</td></tr>
+        <tr><td>2017</td><td>1,09,90,000</td><td>4.10%</td></tr>
+        <tr><td>2016</td><td>1,05,57,000</td><td>4.10%</td></tr>
+        <tr><td>2015</td><td>1,01,41,000</td><td>4.10%</td></tr>
+        <tr><td>2014</td><td>97,42,000</td><td>4.10%</td></tr>
+        <tr><td>2013</td><td>93,58,000</td><td>4.09%</td></tr>
+        <tr><td>2012</td><td>89,90,000</td><td>4.10%</td></tr>
+        <tr><td>2011</td><td>86,36,000</td><td>4.10%</td></tr>
+        <tr><td>2010</td><td>82,96,000</td><td>4.10%</td></tr>
+    </table>
+    <h2>Predictions</h2>
+    <table>
+        <tr>
+            <th>Year</th>
+            <th>Projected Population</th>
+        </tr>
+        <!-- Add rows for each prediction -->
+        <tr><td>2025</td><td>1,32,97,040</td></tr>
+        <tr><td>2030</td><td>1,47,58,920</td></tr>
+        <tr><td>2035</td><td>1,64,05,281</td></tr>
+        <tr><td>2040</td><td>1,82,58,131</td></tr>
+        <tr><td>2045</td><td>2,03,42,124</td></tr>
+        <tr><td>2050</td><td>2,26,84,420</td></tr>
+    </table>
+    <script>
+function getRandomInt(min, max) {
+  min = Math.ceil(min);
+  max = Math.floor(max);
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+setInterval(function() {
+  let randomNumber = getRandomInt(14008000, 13297040);
+  document.getElementById('pop').textContent = randomNumber;
+}, 5000);
+
+
+    </script>
+</body>
+</html>
